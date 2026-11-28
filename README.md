@@ -28,7 +28,7 @@ I'm a Computer Science student interested in software development, problem-solvi
 ---
 ## Find Around Me
 - My Personal Portfolio Website: [Portfolio](https://piyushtomar490.github.io/about-me-/) 🌐
-- Sharing my updates on [LinkedIn](https://www.linkedin.com/in/himanshuy26/) 📋
+- Sharing my updates on [LinkedIn](https://www.linkedin.com/in/piyush-tomar-169668348/) 📋
 
 ## 🛠️ Skills & Technologies
 
